@@ -232,6 +232,10 @@ section + section { border-top: 1px solid var(--line); }
 .duo-pair { display: grid; gap: 18px; }
 .duo-pair img:last-child { width: 78%; justify-self: end; transform: rotate(2deg); margin-top: -40px; }
 
+.paper-sizes { margin: 0; }
+.paper-sizes svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 10px 20px rgba(40, 20, 10, 0.12)); }
+.paper-sizes figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 12px; text-align: center; }
+
 .carousel-shot { border-radius: 10px; box-shadow: var(--shadow); }
 .slide-note { color: var(--muted); font-size: 0.9rem; margin-top: 12px; text-align: center; }
 
